@@ -12,6 +12,8 @@
 ![Supabase](https://img.shields.io/badge/Supabase-Postgres%20%2B%20Auth-3ECF8E?logo=supabase)
 ![TypeScript](https://img.shields.io/badge/TypeScript-88%25-3178C6?logo=typescript)
 
+[หน้าผลงาน](https://devpatipan.github.io/projects/caremate/) · [เบื้องหลัง: กล่องยา ESP32 คุยกับแอปผ่าน Supabase](https://devpatipan.github.io/blog/esp32-supabase-realtime/)
+
 </div>
 
 ---
